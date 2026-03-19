@@ -1,4 +1,4 @@
-### 基于Springboot与Vue的LSTM、随机森林智能家居决策系统
+### 基于Springboot与Vue的智能家居耗电分析决策系统
 
 #### 安装环境
 
